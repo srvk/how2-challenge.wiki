@@ -12,4 +12,9 @@ We recommend using the pip command to install (https://github.com/lium-lst/nmtpy
 For speech recognition evaluation, follow the following steps:
 
 ### Machine Translation and Summarization
-For machine translation and summarization evaluation, we will use `nmtpytorch`. Please install following the instructions above. 
+For machine translation and summarization evaluation, we will use `nmtpytorch`. Please install following the instructions here https://github.com/lium-lst/nmtpytorch.
+
+To evaluate, run:
+nmtpy-coco-metrics hypothesis_file -r reference_file
+
+This will give the results on automatic evaluation metrics like BLEU, METEOR, ROUGE etc.
